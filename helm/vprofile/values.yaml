@@ -30,7 +30,7 @@ initcontainers:
   tag: latest
 ingress:
   enabled: true
-  host: vprofile.hkhinfoteck.xyz
+  host: vprofile.nandudevops.online
   servicePort: 8080
 secrets:
   dbPassword: vprodbpass

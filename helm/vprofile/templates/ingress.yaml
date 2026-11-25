@@ -4,10 +4,9 @@ kind: Ingress
 metadata:
   name: vpro-ingress
   annotations:
-    kubernetes.io/ingress.class: alb
     alb.ingress.kubernetes.io/scheme: internet-facing
     alb.ingress.kubernetes.io/target-type: ip
-    alb.ingress.kubernetes.io/certificate-arn: "<Enter Your Certificate ARN>"
+    alb.ingress.kubernetes.io/certificate-arn: "arn:aws:acm:us-east-1:405804178912:certificate/396725a5-0991-4e7b-b3db-3923fb3c96d8"
     alb.ingress.kubernetes.io/listen-ports: '[{"HTTP":80},{"HTTPS":443}]'
     alb.ingress.kubernetes.io/ssl-redirect: '443'
     alb.ingress.kubernetes.io/backend-protocol: HTTP
