@@ -1,6 +1,6 @@
 app:
   image: 405804178912.dkr.ecr.us-east-1.amazonaws.com/vprofileappimg
-  tag: 98cc4d93ab964971da14d69f7d8eea2da9466d0e
+  tag: dfed4048a9818f372be5cf1ee372d65c284a82a6
   replicas: 2
   containerPort: 8080
   servicePort: 8080
